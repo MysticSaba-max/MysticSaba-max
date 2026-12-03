@@ -1,6 +1,6 @@
 ### Saba — full-stack developer, France
 
-I build web products around media: video, files, and sound next.
+I design, build and run web products, from the interface to the servers.
 
 TypeScript · React · Node · MySQL · Redis · Rust → WASM
 
